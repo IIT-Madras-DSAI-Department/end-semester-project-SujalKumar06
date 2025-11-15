@@ -7,7 +7,7 @@ This repository is the **starter** for your End Semester Project submission in G
 
 > **Scope (as per assignment brief):**
 > Give an introduction to your repository here: Eg. This repository contains a complete implementation for ...
-
+* Repository has implementation of all ML Models for MNIST Datasets.
 ---
 
 **Important Note:** 
@@ -19,13 +19,14 @@ This repository is the **starter** for your End Semester Project submission in G
 ## 📁 Repository Structure
 
 * Describe your repository structure here. Explain about overall code organization.
-
+* algorithms.py has all algorithms
+* main.py is the main executable code
 ---
 
 ## 📦 Installation & Dependencies
 
 * Mention all the related instructions for installation of related packages for running your code here.
-
+* Scipy, Time, numpy, pandas, collections
 ---
 
 ## ▶️ Running the Code
@@ -35,7 +36,7 @@ All experiments should be runnable from the command line **and** reproducible in
 ### A. Command-line (recommended for grading)
 
 * Mention the instructions to run you .py files.
-  
+* Just run the main.py file to run the main file
 ---
 
 ## You can further add your own sections/titles along with corresponding contents here:
